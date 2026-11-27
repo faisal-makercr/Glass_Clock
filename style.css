@@ -28,10 +28,10 @@ body {
 }
 
 .container .circle:nth-child(3) {
-    width: 150px;
-    height: 150px;
+    width: 9.4rem;
+    height: 9.4rem;
     top: 20%;
-    left: 35%;
+    left: 33%;
     background: linear-gradient(#317bf3, #7923a1);
     animation-name: move-up;
 }
@@ -42,8 +42,8 @@ body {
     }
 }
 .container .circle:nth-child(4) {
-    width: 110px;
-    height: 110px;
+    width: 6.9rem;
+    height: 6.9rem;
     top: 63%;
     left: 58%;
     background: linear-gradient(

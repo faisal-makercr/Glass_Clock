@@ -20,6 +20,43 @@
 
             <div class="background"></div>
 
+            <div class="Change-TimeZone">
+                <label class="timeZone-label" for="timeZone-select">TimeZone</label>
+                <div class="timeZone-select-wrap">
+                    <select id="timeZone-select" aria-label="Select time zone">
+                        <option value="" data-label="My Location" selected>My Location</option>
+                        <option value="UTC" data-label="UTC">UTC</option>
+                        <optGroup label="American">
+                            <option value="America/New_York">New York</option>
+                            <option value="Amercia/Chicago">Chicago</option>
+                            <option value="America/Los_Angeles">Los Angeles</option>
+                        </optGroup>
+                        <optGroup label="Asia">
+                            <option value="Asia/Kolkata">Kolkata</option>
+                            <option value="Asia/Tokyo">Tokyo</option>
+                            <option value="Asia/Shanghai">Beijing/ Shanghai</option>
+                            <option value="Asia/dubai">Dubai</option>
+                            <option value="Asia/Seoul">Seoul</option>
+                        </optGroup>
+                        <optGroup label="Europe &amp; Africa ">
+                            <option value="Europe/London">London</option>
+                            <option value="Europe/Paris">Paris</option>
+                            <option value="Europe/Berlin">Berlin</option>
+                            <option value="Europe/Moscow">Moscow</option>
+                            <option value="Africa/Cairo">Cairo</option>
+                        </optGroup>
+                        <optGroup label="Oceania">
+                            <option value="Australia/Sydney">Sydney</option>
+                        </optGroup>
+                    </select>
+                </div>
+                <div class="tz-digital">
+                    <span id="digiTime">--:--:--</span>
+                    <span id="digiZone"></span>
+                    <span id="digiDate"></span>
+                </div>
+            </div>
+
             <div class="circle one"></div>
             <div class="circle two"></div>
 
