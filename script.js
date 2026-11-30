@@ -21,7 +21,7 @@ function updateClock() {
             })
         );
     }
-}
+
 
 const hh = date.getHours();
 const mm = date.getMinutes();
@@ -44,7 +44,7 @@ if (selectedZone === 'local') {
     digiZone.textContent = Intl.DateTimeFormat().resolvedOptions().timeZone;
 }
 else {
-    digiZone.textContent = selectZone;
+    digiZone.textContent = selectedZone;
 }
 
 const faviconTime = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
@@ -56,8 +56,8 @@ const faviconTime = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10
       stroke-linecap="round"/>
       <circle cx="50" cy="50" r="4" fill="white"/>
       </svg>`;
-      favicon.href= 'data:image/svg+xml,' + encodeURLComponent(faviconTime);
-
+      favicon.href= 'data:image/svg+xml,' + encodeURIComponent(faviconTime);
+}
 timeZoneSelect.addEventListener('change', updateClock);
 updateClock();
 setInterval(updateClock, 1000);
