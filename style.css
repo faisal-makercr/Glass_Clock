@@ -151,6 +151,13 @@ body {
     border-radius: 0.1rem;
 }
 
+.clock .second .sec::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    border-radius: 0.1rem;
+    z-index: 12;
+}
 .toggle {
     position: fixed;
     top: 20px;
@@ -238,4 +245,20 @@ input:checked + label svg.sun {
 input:checked + label svg.moon {
     fill: #ffffff;
     opacity: 1;
+}
+
+.change-TimeZone {
+    font-size: 1.2rem;
+    text-align: center;
+    padding: 0.1rem;
+}
+.change-TimeZone {
+    position: fixed;
+    top: 2%;
+    left: 2%;
+    z-index: 100;
+}
+
+.myLoc {
+    text-align: center;
 }
