@@ -9,7 +9,7 @@ const digiDate = document.querySelector('#digiDate');
 const favicon = document.querySelector('#favicon');
 
 function updateClock() {
-    const selectZone = timeZoneSelect.value;
+    const selectedZone = timeZoneSelect.value;
     let date;
     if(selectedZone === 'Local') {
         date = new Date();
@@ -34,7 +34,7 @@ sec.style.transform = `rotateZ(${ss * 6}deg)`;
 digiTime.textContent = date.toLocaleTimeString('en-US', {
     hour12: true
 });
-digiDate.textContent = date.toLocaeDateString('en-US', {
+digiDate.textContent = date.toLocaleDateString('en-US', {
     day: 'numeric',
     month: 'short',
     year: 'numeric'
@@ -46,3 +46,18 @@ if (selectedZone === 'local') {
 else {
     digiZone.textContent = selectZone;
 }
+
+const faviconTime = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#222"/>
+    <circle cx="50" cy="50" r="42" fill="none"
+      stroke="white" stroke-width="3"/>
+    <path d="M50 50 L50 22 M50 50 L70 50"
+      stroke="#ff3d68" stroke-width="5"
+      stroke-linecap="round"/>
+      <circle cx="50" cy="50" r="4" fill="white"/>
+      </svg>`;
+      favicon.href= 'data:image/svg+xml,' + encodeURLComponent(faviconTime);
+
+timeZoneSelect.addEventListener('change', updateClock);
+updateClock();
+setInterval(updateClock, 1000);
