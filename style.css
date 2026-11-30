@@ -31,8 +31,8 @@ body {
 .container .circle.one {
     width: 9.4rem;
     height: 9.4rem;
-    top: 25%;
-    left: 15%;
+    top: 20%;
+    left: 32%;
     z-index: 1;
     background: linear-gradient(#317bf3, #7923a1);
     animation-name: move-up;
@@ -47,7 +47,7 @@ body {
     width: 6.9rem;
     height: 6.9rem;
     top: 63%;
-    left: 65%;
+    left: 58%;
     z-index: 1;
     background: linear-gradient(
         #be3503, #9c5c07
@@ -64,6 +64,7 @@ body {
 .clock {
     position: relative;
     width: min(26rem, 85vw);
+    height: auto;
     aspect-ratio: 1/1;
     z-index: 2;
     display: flex;
@@ -101,6 +102,19 @@ body {
 .clock .minute,
 .clock .second {
     position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.clock .hour .hr,
+.clock .minute .min,
+.clock .second .sec {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
 }
 
 .clock .hour,
@@ -322,7 +336,7 @@ html, body {
         width: 155px;
         padding: 9px;
     }
-    .tz-title {
+    .timeZone {
         font-size: 12px;
     }
     .Change-TimeZone select {
