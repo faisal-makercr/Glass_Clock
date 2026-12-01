@@ -52,7 +52,7 @@ const faviconTime = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10
     <circle cx="50" cy="50" r="42" fill="none"
       stroke="white" stroke-width="3"/>
     <path d="M50 50 L50 22 M50 50 L70 50"
-      stroke="#ff3d68" stroke-width="5"
+      stroke="#ff2958" stroke-width="5"
       stroke-linecap="round"/>
       <circle cx="50" cy="50" r="4" fill="white"/>
       </svg>`;
