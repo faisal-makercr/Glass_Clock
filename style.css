@@ -125,8 +125,8 @@ body {
 
 .clock .minute,
 .clock .minute .min {
-    width: 250px;
-    height: 250px;
+    width: 100px;
+    height: 300px;
 }
 
 .clock .second,
@@ -158,7 +158,7 @@ body {
     content: '';
     position: absolute;
     width: 0.5rem;
-    height: 8.5rem;
+    height: 9.5rem;
     background: #39a2db;
     z-index: 11;
     border-radius: 0.5rem;
