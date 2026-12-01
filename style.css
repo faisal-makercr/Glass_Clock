@@ -396,6 +396,7 @@ html, body {
     background-image:
     radial-gradient(
         circle at 5% calc(var(--y) + 0%),
+        #fff 2px, transparent 4px
     ),
     radial-gradient(
         circle at 5% calc(var(--y) + 25%),
@@ -413,27 +414,30 @@ html, body {
 .snowfall {
     animation: snowfall 20s linear infinite;
     background-size: 65% 100%;
+    background-position: 0 0;
 }
 .snowfall::before {
     inset: -4rem 0 0;
     opacity: 0.7;
     animation: snowfall 27s linear infinite, wind 27s ease-in-out infinite;
-    background-size: 45% 100%
+    background-size: 45% 100%;
+    background-position: 0 0;
 }
 .snowfall::after {
     inset: -8rem 0 0;
     opacity: 0.8;
     animation: snowfall 37s linear infinite, wind 47s ease-in-out infinite;
     background-size:  32% 100%;
+    background-position: 0 0;
 }
 @keyframes snowfall {
     0% {
-        --y: 0%;
+        --y: -100%;
 
     }
     100% {
         --y: 100%;
-        background-position-y: 280px;
+        background-position-y: 100vh;
     }
 }
 @keyframes wind {
