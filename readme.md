@@ -10,7 +10,7 @@ I personally have tried many website based clocks and I don't like them as they 
 ![Bright mode](<Screenshot 2026-12-08 164944.png>)
 Bright mode
 
-![Dark mode](</Clock/Screenshot 2026-12-08 164954.png>)
+![Dark mode](<Screenshot 2026-12-08 164954.png>)
 Dark mode
 
 ## Glass_Clock Github Repository Link:-
